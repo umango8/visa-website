@@ -20,7 +20,7 @@
       "data": {
         "blog_text": "Useful tips for travelers and people aiming for relocation, as well as secrets and life hacks",
         "index_cards_image": {
-          "src": "/storage/settings/zM2Su5Iqpc3NqgbebyxCI6dsQwS00CjBzWI8RfRU.jpg",
+          "src": "/storage/settings/zM2Su5Iqpc3NqgbebyxCI6dsQwS00CjBzWI8RfRU.webp",
           "width": 4096,
           "height": 2734
         },
@@ -42,7 +42,7 @@
         "mount_text_left": "Entrust us with the routine and free up time for more important things",
         "mount_text_right": "Comfort and care for each client is our main goal. Established connections allow us to solve any task almost anywhere in the world.",
         "we_image": {
-          "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.jpg",
+          "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.webp",
           "width": 5066,
           "height": 5030
         },
@@ -62,13 +62,13 @@
         ],
         "advantage_slider_description": "We started in 2016 with a premium concierge service that combined travel and assistant services. Now we have opened offices in several cities in Russia and are opening an office in Dubai to be closer to our clients around the world.",
         "advantage_slider_image": {
-          "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.jpg",
+          "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.webp",
           "width": 5066,
           "height": 5030
         },
         "advantage_slider_title": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
         "expirience_image": {
-          "src": "/storage/settings/A6CwlwHISfDvnMnT5Al4M6emK4uNTlHKxnRWYhHU.png",
+          "src": "/storage/settings/A6CwlwHISfDvnMnT5Al4M6emK4uNTlHKxnRWYhHU.webp",
           "width": 1920,
           "height": 1000
         },
@@ -175,7 +175,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/romania.png",
+          "src": "/img/romania.webp",
           "alt": "10 interesting facts about Romania"
         },
         "theme": "Citizenship",
@@ -290,7 +290,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -305,7 +305,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "10 Most Interesting Facts About Italy"
             },
             "theme": "Visas",
@@ -320,7 +320,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "10 Interesting Facts About Mexico"
             },
             "theme": "Travel Abroad",
@@ -412,7 +412,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -656,7 +656,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -671,7 +671,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "10 Most Interesting Facts About Italy"
             },
             "theme": "Visas",
@@ -686,7 +686,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "10 Interesting Facts About Mexico"
             },
             "theme": "Travel Abroad",
@@ -778,7 +778,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -793,7 +793,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "10 Most Interesting Facts About Italy"
             },
             "theme": "Visas",
@@ -808,7 +808,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "10 Interesting Facts About Mexico"
             },
             "theme": "Travel Abroad",
@@ -976,7 +976,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -1068,7 +1068,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -1083,7 +1083,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "10 Most Interesting Facts About Italy"
             },
             "theme": "Visas",
@@ -1098,7 +1098,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "10 Interesting Facts About Mexico"
             },
             "theme": "Travel Abroad",
@@ -1190,7 +1190,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "10 Interesting Facts About Romania"
             },
             "theme": "Citizenship",
@@ -1282,7 +1282,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "10 Most Interesting Facts About Italy"
             },
             "theme": "Visas",
@@ -1374,7 +1374,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "10 Interesting Facts About Mexico"
             },
             "theme": "Travel Abroad",
@@ -2909,7 +2909,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/mexico.png",
+          "src": "/img/mexico.webp",
           "alt": "10 Interesting Facts About Mexico"
         },
         "theme": "Vacation Abroad",
@@ -2945,7 +2945,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/italy.png",
+          "src": "/img/italy.webp",
           "alt": "10 Most Interesting Facts About Italy"
         },
         "theme": "Visas",
@@ -3022,20 +3022,20 @@
           "photo": {
             "width": 853,
             "height": 1280,
-            "src": "/storage/media/227/IMG_8452.JPG",
+            "src": "/storage/media/227/IMG_8452.webp",
             "alt": "Alina Silaeva"
           },
           "images": [
             {
               "width": 1632,
               "height": 2172,
-              "src": "/storage/media/257/b8fddaa93b5bd6d2a1d628e6a1064bf3-1.jpg",
+              "src": "/storage/media/257/b8fddaa93b5bd6d2a1d628e6a1064bf3-1.webp",
               "alt": "Alina Silaeva"
             },
             {
               "width": 1558,
               "height": 1571,
-              "src": "/storage/media/256/d9efca52a3f432c291b9354aecb9ccc2-1.jpg",
+              "src": "/storage/media/256/d9efca52a3f432c291b9354aecb9ccc2-1.webp",
               "alt": "Alina Silaeva"
             }
           ]
@@ -3057,7 +3057,7 @@
             "picture": {
               "width": 2024,
               "height": 2204,
-              "src": "/img/events.png",
+              "src": "/img/events.webp",
               "alt": "Purchase of event tickets"
             }
           },
@@ -3069,7 +3069,7 @@
             "picture": {
               "width": 2602,
               "height": 3252,
-              "src": "/img/hotels.jpg",
+              "src": "/img/hotels.webp",
               "alt": "Hotel booking"
             }
           },
@@ -3081,7 +3081,7 @@
             "picture": {
               "width": 2028,
               "height": 2204,
-              "src": "/img/money.png",
+              "src": "/img/money.webp",
               "alt": "Money transfers"
             }
           },
@@ -3093,7 +3093,7 @@
             "picture": {
               "width": 3024,
               "height": 4032,
-              "src": "/img/restaurans.jpg",
+              "src": "/img/restaurans.webp",
               "alt": "Restaurant table booking"
             }
           },
@@ -3105,7 +3105,7 @@
             "picture": {
               "width": 3500,
               "height": 2333,
-              "src": "/img/transport.jpg",
+              "src": "/img/transport.webp",
               "alt": "Vehicle rental"
             }
           },
@@ -3117,7 +3117,7 @@
             "picture": {
               "width": 4096,
               "height": 2731,
-              "src": "/img/vip.jpg",
+              "src": "/img/vip.webp",
               "alt": "VIP concierge service"
             }
           },
@@ -3129,7 +3129,7 @@
             "picture": {
               "width": 4096,
               "height": 2309,
-              "src": "/img/avia.jpg",
+              "src": "/img/avia.webp",
               "alt": "Business aviation"
             }
           }
@@ -3148,7 +3148,7 @@
         "picture": {
           "width": 2024,
           "height": 2204,
-          "src": "/img/events.png",
+          "src": "/img/events.webp",
           "alt": "Purchase of event tickets"
         },
         "utp": [
@@ -3179,7 +3179,7 @@
         "picture": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/vip.jpg",
+          "src": "/img/vip.webp",
           "alt": "VIP concierge service"
         },
         "utp": [
@@ -3210,7 +3210,7 @@
         "picture": {
           "width": 3024,
           "height": 4032,
-          "src": "/img/restaurans.jpg",
+          "src": "/img/restaurans.webp",
           "alt": "Restaurant table booking"
         },
         "utp": [
@@ -3241,7 +3241,7 @@
         "picture": {
           "width": 2602,
           "height": 3252,
-          "src": "/img/hotels.jpg",
+          "src": "/img/hotels.webp",
           "alt": "Hotel booking"
         },
         "utp": [
@@ -3272,7 +3272,7 @@
         "picture": {
           "width": 2028,
           "height": 2204,
-          "src": "/img/money.png",
+          "src": "/img/money.webp",
           "alt": "Money transfers"
         },
         "utp": [
@@ -3303,7 +3303,7 @@
         "picture": {
           "width": 4096,
           "height": 2309,
-          "src": "/img/avia.jpg",
+          "src": "/img/avia.webp",
           "alt": "Business aviation"
         },
         "utp": [
@@ -3334,7 +3334,7 @@
         "picture": {
           "width": 3500,
           "height": 2333,
-          "src": "/img/transport.jpg",
+          "src": "/img/transport.webp",
           "alt": "Vehicle rental"
         },
         "utp": [
@@ -3483,7 +3483,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/usa.png",
+          "src": "/img/usa.webp",
           "alt": "USA"
         },
         "index_description": "The USA is considered the most challenging destination, but with us, you can prepare for your visa application at the highest level.",
@@ -3523,7 +3523,7 @@
         "request_image": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/usa-small.jpg",
+          "src": "/img/usa-small.webp",
           "alt": "USA"
         }
       }
@@ -3555,7 +3555,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/china.png",
+          "src": "/img/china.webp",
           "alt": "China"
         },
         "index_description": "China is a destination experiencing rapidly growing demand this year.",
@@ -3623,7 +3623,7 @@
         "request_image": {
           "width": 4096,
           "height": 2732,
-          "src": "/img/china-small.jpg",
+          "src": "/img/china-small.webp",
           "alt": "China"
         }
       }
@@ -3655,7 +3655,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/uae.png",
+          "src": "/img/uae.webp",
           "alt": "UAE"
         },
         "meta": {
@@ -3671,7 +3671,7 @@
         "request_image": {
           "width": 3024,
           "height": 4032,
-          "src": "/img/uae-small.jpg",
+          "src": "/img/uae-small.webp",
           "alt": "UAE"
         }
       }
@@ -3703,7 +3703,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/mexico.png",
+          "src": "/img/mexico.webp",
           "alt": "Mexico"
         },
         "meta": {
@@ -3737,7 +3737,7 @@
           "picture": {
             "width": 7680,
             "height": 4000,
-            "src": "/img/mexico.png",
+            "src": "/img/mexico.webp",
             "alt": "Mexico"
           }
         },
@@ -3751,7 +3751,7 @@
         "request_image": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/mexico-small.jpg",
+          "src": "/img/mexico-small.webp",
           "alt": "Mexico"
         }
       }
@@ -3783,7 +3783,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/romania.png",
+          "src": "/img/romania.webp",
           "alt": "Romania"
         },
         "index_description": "We will help you obtain citizenship that allows visa-free travel.",
@@ -3813,7 +3813,7 @@
           "picture": {
             "width": 7680,
             "height": 4000,
-            "src": "/img/romania.png",
+            "src": "/img/romania.webp",
             "alt": "Romania"
           }
         },
@@ -3832,25 +3832,25 @@
             {
               "width": 1623,
               "height": 2215,
-              "src": "/storage/media/241/b13d6b5f70f2f81b2b6f719446b92ba3.jpg",
+              "src": "/storage/media/241/b13d6b5f70f2f81b2b6f719446b92ba3.webp",
               "alt": "Romania"
             },
             {
               "width": 3277,
               "height": 2028,
-              "src": "/storage/media/242/9470f051d61b3369beae69127ef913f2.jpg",
+              "src": "/storage/media/242/9470f051d61b3369beae69127ef913f2.webp",
               "alt": "Romania"
             },
             {
               "width": 2018,
               "height": 2801,
-              "src": "/storage/media/243/b408abb824d7966a452a4c38e7a2475d.jpg",
+              "src": "/storage/media/243/b408abb824d7966a452a4c38e7a2475d.webp",
               "alt": "Romania"
             },
             {
               "width": 2853,
               "height": 1956,
-              "src": "/storage/media/244/e25c2ec9be86f8bd983660717cfdcaeb.jpg",
+              "src": "/storage/media/244/e25c2ec9be86f8bd983660717cfdcaeb.webp",
               "alt": "Romania"
             }
           ]
@@ -3899,7 +3899,7 @@
         "request_image": {
           "width": 3984,
           "height": 2656,
-          "src": "/img/romania-small.jpg",
+          "src": "/img/romania-small.webp",
           "alt": "Romania"
         }
       }
@@ -3931,7 +3931,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/turkey.png",
+          "src": "/img/turkey.webp",
           "alt": "Turkey"
         },
         "meta": {
@@ -3954,7 +3954,7 @@
         "request_image": {
           "width": 3024,
           "height": 4032,
-          "src": "/img/turkey-small.jpg",
+          "src": "/img/turkey-small.webp",
           "alt": "Turkey"
         }
       }
@@ -3986,7 +3986,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/spain.png",
+          "src": "/img/spain.webp",
           "alt": "Spain"
         },
         "country_description": "Spain is one of the most attractive countries for vacation based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -4013,7 +4013,7 @@
           "picture": {
             "width": 7680,
             "height": 4000,
-            "src": "/img/spain.png",
+            "src": "/img/spain.webp",
             "alt": "Spain"
           }
         },
@@ -4054,25 +4054,25 @@
             {
               "width": 1891,
               "height": 2342,
-              "src": "/storage/media/245/0af017977aac94f34749d410b577e37d.jpg",
+              "src": "/storage/media/245/0af017977aac94f34749d410b577e37d.webp",
               "alt": "Spain"
             },
             {
               "width": 2304,
               "height": 1610,
-              "src": "/storage/media/246/5abad291d214869af3224628fe09cc47.jpg",
+              "src": "/storage/media/246/5abad291d214869af3224628fe09cc47.webp",
               "alt": "Spain"
             },
             {
               "width": 2661,
               "height": 3639,
-              "src": "/storage/media/247/d1b1c2d82a5664387eb34aae616aa431.jpg",
+              "src": "/storage/media/247/d1b1c2d82a5664387eb34aae616aa431.webp",
               "alt": "Spain"
             },
             {
               "width": 2189,
               "height": 1363,
-              "src": "/storage/media/248/ff60d44b294a1d8933d18d1986d88607.jpg",
+              "src": "/storage/media/248/ff60d44b294a1d8933d18d1986d88607.webp",
               "alt": "Spain"
             }
           ]
@@ -4088,7 +4088,7 @@
         "request_image": {
           "width": 4084,
           "height": 3476,
-          "src": "/img/spain-small",
+          "src": "/img/spain-small.webp",
           "alt": "Spain"
         }
       }
@@ -4120,7 +4120,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/portugal.png",
+          "src": "/img/portugal.webp",
           "alt": "Portugal"
         },
         "country_description": "Portugal is a stable destination with a positive trend and attractive processing times.",
@@ -4192,7 +4192,7 @@
         "request_image": {
           "width": 2656,
           "height": 3868,
-          "src": "/img/portugal-small.jpg",
+          "src": "/img/portugal-small.webp",
           "alt": "Portugal"
         }
       }
@@ -4224,7 +4224,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/italy.png",
+          "src": "/img/italy.webp",
           "alt": "Italy"
         },
         "country_description": "Italy is one of the best destinations based on recent years' performance. Stable issuance trend.",
@@ -4297,7 +4297,7 @@
         "request_image": {
           "width": 2731,
           "height": 4096,
-          "src": "/img/italy-small.jpg",
+          "src": "/img/italy-small.webp",
           "alt": "Italy"
         }
       }
@@ -4334,7 +4334,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/engl.png",
+              "src": "/img/engl.webp",
               "alt": "United Kingdom"
             },
             "index_description": "The United Kingdom remains one of the most popular travel destinations."
@@ -4362,7 +4362,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/greece.png",
+              "src": "/img/greece.webp",
               "alt": "Greece"
             },
             "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -4391,7 +4391,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -4420,7 +4420,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "Italy"
             },
             "country_description": "Italy is one of the top destinations based on recent years' performance. Stable issuance trends.",
@@ -4449,7 +4449,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/china.png",
+              "src": "/img/china.webp",
               "alt": "China"
             },
             "index_description": "China is a destination gaining significant demand this year."
@@ -4477,7 +4477,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/portugal.png",
+              "src": "/img/portugal.webp",
               "alt": "Portugal"
             },
             "country_description": "Portugal is a stable destination with positive trends and attractive processing times.",
@@ -4506,7 +4506,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/usa.png",
+              "src": "/img/usa.webp",
               "alt": "USA"
             },
             "index_description": "The USA is considered the most challenging destination, but with us, you can prepare for your visa application at the highest level."
@@ -4534,7 +4534,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/france.png",
+              "src": "/img/france.webp",
               "alt": "France"
             },
             "country_description": "France is an extraordinary country with numerous well-preserved ancient architectural monuments.",
@@ -4607,7 +4607,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/greece.png",
+              "src": "/img/greece.webp",
               "alt": "Greece"
             },
             "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -4636,7 +4636,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -4665,7 +4665,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "Italy"
             },
             "country_description": "Italy is one of the top destinations based on recent years' performance. Stable issuance trends.",
@@ -4694,7 +4694,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/portugal.png",
+              "src": "/img/portugal.webp",
               "alt": "Portugal"
             },
             "country_description": "Portugal is a stable destination with positive trends and attractive processing times.",
@@ -4723,7 +4723,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/france.png",
+              "src": "/img/france.webp",
               "alt": "France"
             },
             "country_description": "France is an extraordinary country with numerous well-preserved ancient architectural monuments.",
@@ -4796,7 +4796,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -4856,7 +4856,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           },
@@ -4883,7 +4883,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -4943,7 +4943,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable."
@@ -4971,7 +4971,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/uae.png",
+              "src": "/img/uae.webp",
               "alt": "UAE"
             }
           },
@@ -4998,7 +4998,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/turkey.png",
+              "src": "/img/turkey.webp",
               "alt": "Turkey"
             }
           }
@@ -5057,7 +5057,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/engl.png",
+              "src": "/img/engl.webp",
               "alt": "United Kingdom"
             },
             "index_description": "The United Kingdom remains one of the most popular travel destinations."
@@ -5085,7 +5085,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/greece.png",
+              "src": "/img/greece.webp",
               "alt": "Greece"
             },
             "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -5114,7 +5114,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -5143,7 +5143,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "Italy"
             },
             "country_description": "Italy is one of the top destinations based on recent years' performance. Stable issuance trends.",
@@ -5172,7 +5172,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/china.png",
+              "src": "/img/china.webp",
               "alt": "China"
             },
             "index_description": "China is a destination gaining significant demand this year."
@@ -5200,7 +5200,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/portugal.png",
+              "src": "/img/portugal.webp",
               "alt": "Portugal"
             },
             "country_description": "Portugal is a stable destination with positive trends and attractive processing times.",
@@ -5229,7 +5229,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/usa.png",
+              "src": "/img/usa.webp",
               "alt": "USA"
             },
             "index_description": "The USA is considered the most challenging destination, but with us, you can prepare for your visa application at the highest level."
@@ -5257,7 +5257,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/france.png",
+              "src": "/img/france.webp",
               "alt": "France"
             },
             "country_description": "France is an extraordinary country with numerous well-preserved ancient architectural monuments.",
@@ -5330,7 +5330,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           },
@@ -5357,7 +5357,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -5417,7 +5417,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -5493,7 +5493,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/engl.png",
+              "src": "/img/engl.webp",
               "alt": "United Kingdom"
             },
             "index_description": "The United Kingdom remains one of the most popular travel destinations."
@@ -5521,7 +5521,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/greece.png",
+              "src": "/img/greece.webp",
               "alt": "Greece"
             },
             "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -5550,7 +5550,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable."
@@ -5578,7 +5578,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -5607,7 +5607,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/italy.png",
+              "src": "/img/italy.webp",
               "alt": "Italy"
             },
             "country_description": "Italy is one of the top destinations based on recent years' performance. Stable issuance trends.",
@@ -5636,7 +5636,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/kaz.png",
+              "src": "/img/kaz.webp",
               "alt": "Kazakhstan"
             }
           },
@@ -5663,7 +5663,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/kir.png",
+              "src": "/img/kir.webp",
               "alt": "Kyrgyzstan"
             },
             "index_description": "We will assist in obtaining a card with a minimal document package and without powers of attorney."
@@ -5691,7 +5691,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/china.png",
+              "src": "/img/china.webp",
               "alt": "China"
             },
             "index_description": "China is a destination gaining significant demand this year."
@@ -5719,7 +5719,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           },
@@ -5746,7 +5746,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/uae.png",
+              "src": "/img/uae.webp",
               "alt": "UAE"
             }
           }
@@ -5821,7 +5821,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/engl.png",
+              "src": "/img/engl.webp",
               "alt": "United Kingdom"
             },
             "index_description": "The United Kingdom remains one of the most popular travel destinations."
@@ -5849,7 +5849,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/greece.png",
+              "src": "/img/greece.webp",
               "alt": "Greece"
             },
             "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -5878,7 +5878,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -5951,7 +5951,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           },
@@ -5978,7 +5978,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -6038,7 +6038,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -6098,7 +6098,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           }
@@ -6157,7 +6157,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/mexico.png",
+              "src": "/img/mexico.webp",
               "alt": "Mexico"
             }
           },
@@ -6184,7 +6184,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/romania.png",
+              "src": "/img/romania.webp",
               "alt": "Romania"
             },
             "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -6244,7 +6244,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable."
@@ -6272,7 +6272,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/uae.png",
+              "src": "/img/uae.webp",
               "alt": "UAE"
             }
           },
@@ -6299,7 +6299,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/turkey.png",
+              "src": "/img/turkey.webp",
               "alt": "Turkey"
             }
           }
@@ -6358,7 +6358,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/spain.png",
+              "src": "/img/spain.webp",
               "alt": "Spain"
             },
             "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable."
@@ -6386,7 +6386,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/uae.png",
+              "src": "/img/uae.webp",
               "alt": "UAE"
             }
           },
@@ -6413,7 +6413,7 @@
             "picture": {
               "width": 7680,
               "height": 4000,
-              "src": "/img/turkey.png",
+              "src": "/img/turkey.webp",
               "alt": "Turkey"
             }
           }
@@ -6469,7 +6469,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/engl.png",
+          "src": "/img/engl.webp",
           "alt": "United Kingdom"
         },
         "index_description": "The United Kingdom remains one of the most popular travel destinations.",
@@ -6506,7 +6506,7 @@
         "request_image": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/engl-small.jpg",
+          "src": "/img/engl-small.webp",
           "alt": "United Kingdom"
         }
       }
@@ -6538,7 +6538,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/greece.png",
+          "src": "/img/greece.webp",
           "alt": "Greece"
         },
         "country_description": "Greece is the most popular country in the summer season. It attracts with its fast processing times.",
@@ -6610,7 +6610,7 @@
         "request_image": {
           "width": 2730,
           "height": 4096,
-          "src": "/img/greece-small.jpg",
+          "src": "/img/greece-small.webp",
           "alt": "Greece"
         }
       }
@@ -6642,7 +6642,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/spain.png",
+          "src": "/img/spain.webp",
           "alt": "Spain"
         },
         "country_description": "Spain is one of the most attractive countries for vacation based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -6711,7 +6711,7 @@
         "request_image": {
           "width": 2592,
           "height": 1944,
-          "src": "/img/spain-small.jpg",
+          "src": "/img/spain-small.webp",
           "alt": "Spain"
         }
       }
@@ -6743,7 +6743,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/france.png",
+          "src": "/img/france.webp",
           "alt": "France"
         },
         "country_description": "Australia - Italy — an extraordinary country with numerous well-preserved ancient architectural monuments.",
@@ -6812,7 +6812,7 @@
         "request_image": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/france-small.jpg",
+          "src": "/img/france-small.webp",
           "alt": "France"
         }
       }

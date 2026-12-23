@@ -7,10 +7,6 @@ export function setLenis(instance: Lenis | null): void {
   lenisInstance = instance;
 }
 
-export function getLenis(): Lenis | null {
-  return lenisInstance;
-}
-
 export function scrollToTopImmediate(): void {
   if (lenisInstance) {
     lenisInstance.scrollTo(0, { immediate: true, force: true });

@@ -115,7 +115,7 @@ export default function Footer({ phone, email, address, mapLink, tgLink, instLin
         <div className="footer__center">
           <Responsive className="window-decor">
             <Image
-              src="/img/clouds-bg-1.jpg"
+              src="/img/clouds-bg-1.webp"
               width={663}
               height={900}
               alt=""
@@ -125,7 +125,7 @@ export default function Footer({ phone, email, address, mapLink, tgLink, instLin
             />
             <div className="footer__clouds-inner js-magnet-image">
               <Image
-                src="/img/clouds.png"
+                src="/img/clouds.webp"
                 width={2354}
                 height={417}
                 alt=""

@@ -33,7 +33,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/romania.png",
+        "src": "/img/romania.webp",
         "alt": "10 Interesting Facts About Romania"
       },
       "theme": "Citizenship",
@@ -48,7 +48,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/italy.png",
+        "src": "/img/italy.webp",
         "alt": "10 Most Interesting Facts About Italy"
       },
       "theme": "Visas",
@@ -63,7 +63,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/mexico.png",
+        "src": "/img/mexico.webp",
         "alt": "10 Interesting Facts About Mexico"
       },
       "theme": "Travel Abroad",
@@ -103,7 +103,7 @@
         "picture": {
           "width": 2024,
           "height": 2204,
-          "src": "/img/events.png",
+          "src": "/img/events.webp",
           "alt": "Purchase of event tickets"
         }
       },
@@ -115,7 +115,7 @@
         "picture": {
           "width": 2602,
           "height": 3252,
-          "src": "/img/hotels.jpg",
+          "src": "/img/hotels.webp",
           "alt": "Hotel booking"
         }
       },
@@ -127,7 +127,7 @@
         "picture": {
           "width": 2028,
           "height": 2204,
-          "src": "/img/money.png",
+          "src": "/img/money.webp",
           "alt": "Money transfers"
         }
       },
@@ -139,7 +139,7 @@
         "picture": {
           "width": 3024,
           "height": 4032,
-          "src": "/img/restaurans.jpg",
+          "src": "/img/restaurans.webp",
           "alt": "Restaurant table booking"
         }
       },
@@ -151,7 +151,7 @@
         "picture": {
           "width": 3500,
           "height": 2333,
-          "src": "/img/transport.jpg",
+          "src": "/img/transport.webp",
           "alt": "Vehicle rental"
         }
       },
@@ -163,7 +163,7 @@
         "picture": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/vip.jpg",
+          "src": "/img/vip.webp",
           "alt": "VIP concierge service"
         }
       },
@@ -175,7 +175,7 @@
         "picture": {
           "width": 4096,
           "height": 2309,
-          "src": "/img/avia.jpg",
+          "src": "/img/avia.webp",
           "alt": "Business aviation"
         }
       }
@@ -208,7 +208,7 @@
       "picture": {
         "width": 2024,
         "height": 2204,
-        "src": "/img/events.png",
+        "src": "/img/events.webp",
         "alt": "Purchase of event tickets"
       }
     },
@@ -220,7 +220,7 @@
       "picture": {
         "width": 2602,
         "height": 3252,
-        "src": "/img/hotels.jpg",
+        "src": "/img/hotels.webp",
         "alt": "Hotel booking"
       }
     },
@@ -232,7 +232,7 @@
       "picture": {
         "width": 2028,
         "height": 2204,
-        "src": "/img/money.png",
+        "src": "/img/money.webp",
         "alt": "Money transfers"
       }
     },
@@ -244,7 +244,7 @@
       "picture": {
         "width": 3024,
         "height": 4032,
-        "src": "/img/restaurans.jpg",
+        "src": "/img/restaurans.webp",
         "alt": "Restaurant table booking"
       }
     },
@@ -256,7 +256,7 @@
       "picture": {
         "width": 3500,
         "height": 2333,
-        "src": "/img/transport.jpg",
+        "src": "/img/transport.webp",
         "alt": "Vehicle rental"
       }
     },
@@ -268,7 +268,7 @@
       "picture": {
         "width": 4096,
         "height": 2731,
-        "src": "/img/vip.jpg",
+        "src": "/img/vip.webp",
         "alt": "VIP concierge service"
       }
     },
@@ -280,7 +280,7 @@
       "picture": {
         "width": 4096,
         "height": 2309,
-        "src": "/img/avia.jpg",
+        "src": "/img/avia.webp",
         "alt": "Business aviation"
       }
     }
@@ -387,7 +387,7 @@
     "picture": {
       "width": 7680,
       "height": 4000,
-      "src": "/img/romania.png",
+      "src": "/img/romania.webp",
       "alt": "10 Interesting Facts About Romania"
     },
     "theme": "Citizenship",
@@ -429,7 +429,7 @@
   "advantagesTitle": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
   "advantagesDescr": "We started in 2016 with a premium concierge service that combined travel and assistant services. Now we have opened offices in several cities in Russia and are opening an office in Dubai to be closer to our clients around the world.",
   "advantagesImage": {
-    "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.jpg",
+    "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.webp",
     "width": 5066,
     "height": 5030
   },
@@ -475,20 +475,20 @@
       "photo": {
         "width": 853,
         "height": 1280,
-        "src": "/storage/media/227/IMG_8452.JPG",
+        "src": "/storage/media/227/IMG_8452.webp",
         "alt": "Alina Silaeva"
       },
       "images": [
         {
           "width": 1632,
           "height": 2172,
-          "src": "/storage/media/257/b8fddaa93b5bd6d2a1d628e6a1064bf3-1.jpg",
+          "src": "/storage/media/257/b8fddaa93b5bd6d2a1d628e6a1064bf3-1.webp",
           "alt": "Alina Silaeva"
         },
         {
           "width": 1558,
           "height": 1571,
-          "src": "/storage/media/256/d9efca52a3f432c291b9354aecb9ccc2-1.jpg",
+          "src": "/storage/media/256/d9efca52a3f432c291b9354aecb9ccc2-1.webp",
           "alt": "Alina Silaeva"
         }
       ]
@@ -496,12 +496,12 @@
   ],
   "experienceText": "Together, we have traveled to over 200 countries and are ready to share our experience with you",
   "experienceImage": {
-    "src": "/storage/settings/A6CwlwHISfDvnMnT5Al4M6emK4uNTlHKxnRWYhHU.png",
+    "src": "/storage/settings/A6CwlwHISfDvnMnT5Al4M6emK4uNTlHKxnRWYhHU.webp",
     "width": 1920,
     "height": 1000
   },
   "actionImage": {
-    "src": "/upload/about/action.jpg",
+    "src": "/upload/about/action.webp",
     "width": 1920,
     "height": 1080
   },
@@ -532,12 +532,12 @@
       "name": "Morning in the Desert",
       "images": [
         {
-          "src": "/upload/about/gallery-1.jpg",
+          "src": "/upload/about/gallery-1.webp",
           "width": 334,
           "height": 430
         },
         {
-          "src": "/upload/about/gallery-2.jpg",
+          "src": "/upload/about/gallery-2.webp",
           "width": 334,
           "height": 430
         }
@@ -548,12 +548,12 @@
       "name": "Hiking in the Mountains. Romania",
       "images": [
         {
-          "src": "/upload/about/gallery-3.jpg",
+          "src": "/upload/about/gallery-3.webp",
           "width": 334,
           "height": 430
         },
         {
-          "src": "/upload/about/gallery-4.jpg",
+          "src": "/upload/about/gallery-4.webp",
           "width": 334,
           "height": 430
         }
@@ -564,12 +564,12 @@
       "name": "Trip to Norway",
       "images": [
         {
-          "src": "/upload/about/gallery-5.jpg",
+          "src": "/upload/about/gallery-5.webp",
           "width": 334,
           "height": 430
         },
         {
-          "src": "/upload/about/gallery-6.jpg",
+          "src": "/upload/about/gallery-6.webp",
           "width": 334,
           "height": 430
         }

@@ -25,7 +25,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/romania.png",
+        "src": "/img/romania.webp",
         "alt": "10 Interesting Facts About Romania"
       },
       "theme": "Citizenship",
@@ -40,7 +40,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/italy.png",
+        "src": "/img/italy.webp",
         "alt": "10 Most Interesting Facts About Italy"
       },
       "theme": "Visas",
@@ -55,7 +55,7 @@
       "picture": {
         "width": 7680,
         "height": 4000,
-        "src": "/img/mexico.png",
+        "src": "/img/mexico.webp",
         "alt": "10 Interesting Facts About Mexico"
       },
       "theme": "Travel Abroad",
@@ -95,7 +95,7 @@
         "picture": {
           "width": 2024,
           "height": 2204,
-          "src": "/img/events.png",
+          "src": "/img/events.webp",
           "alt": "Purchase of event tickets"
         }
       },
@@ -107,7 +107,7 @@
         "picture": {
           "width": 2602,
           "height": 3252,
-          "src": "/img/hotels.jpg",
+          "src": "/img/hotels.webp",
           "alt": "Hotel booking"
         }
       },
@@ -119,7 +119,7 @@
         "picture": {
           "width": 2028,
           "height": 2204,
-          "src": "/img/money.png",
+          "src": "/img/money.webp",
           "alt": "Money transfers"
         }
       },
@@ -131,7 +131,7 @@
         "picture": {
           "width": 3024,
           "height": 4032,
-          "src": "/img/restaurans.jpg",
+          "src": "/img/restaurans.webp",
           "alt": "Restaurant table booking"
         }
       },
@@ -143,7 +143,7 @@
         "picture": {
           "width": 3500,
           "height": 2333,
-          "src": "/img/transport.jpg",
+          "src": "/img/transport.webp",
           "alt": "Vehicle rental"
         }
       },
@@ -155,7 +155,7 @@
         "picture": {
           "width": 4096,
           "height": 2731,
-          "src": "/img/vip.jpg",
+          "src": "/img/vip.webp",
           "alt": "VIP concierge service"
         }
       },
@@ -167,7 +167,7 @@
         "picture": {
           "width": 4096,
           "height": 2309,
-          "src": "/img/avia.jpg",
+          "src": "/img/avia.webp",
           "alt": "Business aviation"
         }
       }
@@ -200,7 +200,7 @@
       "picture": {
         "width": 2024,
         "height": 2204,
-        "src": "/img/events.png",
+        "src": "/img/events.webp",
         "alt": "Purchase of event tickets"
       }
     },
@@ -212,7 +212,7 @@
       "picture": {
         "width": 2602,
         "height": 3252,
-        "src": "/img/hotels.jpg",
+        "src": "/img/hotels.webp",
         "alt": "Hotel booking"
       }
     },
@@ -224,7 +224,7 @@
       "picture": {
         "width": 2028,
         "height": 2204,
-        "src": "/img/money.png",
+        "src": "/img/money.webp",
         "alt": "Money transfers"
       }
     },
@@ -236,7 +236,7 @@
       "picture": {
         "width": 3024,
         "height": 4032,
-        "src": "/img/restaurans.jpg",
+        "src": "/img/restaurans.webp",
         "alt": "Restaurant table booking"
       }
     },
@@ -248,7 +248,7 @@
       "picture": {
         "width": 3500,
         "height": 2333,
-        "src": "/img/transport.jpg",
+        "src": "/img/transport.webp",
         "alt": "Vehicle rental"
       }
     },
@@ -260,7 +260,7 @@
       "picture": {
         "width": 4096,
         "height": 2731,
-        "src": "/img/vip.jpg",
+        "src": "/img/vip.webp",
         "alt": "VIP concierge service"
       }
     },
@@ -272,7 +272,7 @@
       "picture": {
         "width": 4096,
         "height": 2309,
-        "src": "/img/avia.jpg",
+        "src": "/img/avia.webp",
         "alt": "Business aviation"
       }
     }
@@ -379,7 +379,7 @@
     "picture": {
       "width": 7680,
       "height": 4000,
-      "src": "/img/romania.png",
+      "src": "/img/romania.webp",
       "alt": "10 Interesting Facts About Romania"
     },
     "theme": "Citizenship",
@@ -439,7 +439,7 @@
     "picture": {
       "width": 7680,
       "height": 4000,
-      "src": "/img/romania.png",
+      "src": "/img/romania.webp",
       "alt": "Romania"
     },
     "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -472,7 +472,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/mexico.png",
+          "src": "/img/mexico.webp",
           "alt": "Mexico"
         }
       },
@@ -499,7 +499,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/romania.png",
+          "src": "/img/romania.webp",
           "alt": "Romania"
         },
         "index_description": "We will help you obtain citizenship, allowing you to travel visa-free."
@@ -529,7 +529,7 @@
     }
   },
   "cardsImage": {
-    "src": "/storage/settings/zM2Su5Iqpc3NqgbebyxCI6dsQwS00CjBzWI8RfRU.jpg",
+    "src": "/storage/settings/zM2Su5Iqpc3NqgbebyxCI6dsQwS00CjBzWI8RfRU.webp",
     "width": 4096,
     "height": 2734
   },
@@ -540,7 +540,7 @@
   "aboutCount": 0,
   "aboutText": "",
   "aboutImage": {
-    "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.jpg",
+    "src": "/storage/settings/4i1vp0Mri1VhDzF6UCs5wBjM0SrsiXxbirFew6Ze.webp",
     "width": 5066,
     "height": 5030
   },
@@ -587,7 +587,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/romania.png",
+          "src": "/img/romania.webp",
           "alt": "10 Interesting Facts About Romania"
         },
         "theme": "Citizenship",
@@ -602,7 +602,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/italy.png",
+          "src": "/img/italy.webp",
           "alt": "10 Most Interesting Facts About Italy"
         },
         "theme": "Visas",
@@ -617,7 +617,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/mexico.png",
+          "src": "/img/mexico.webp",
           "alt": "10 Interesting Facts About Mexico"
         },
         "theme": "Travel Abroad",
@@ -723,7 +723,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/greece.png",
+          "src": "/img/greece.webp",
           "alt": "Greece"
         },
         "country_description": "Greece is the most popular destination in the summer season. It attracts with its fast processing times.",
@@ -752,7 +752,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/spain.png",
+          "src": "/img/spain.webp",
           "alt": "Spain"
         },
         "country_description": "Spain is one of the most attractive vacation destinations based on last year's results. Approval statistics are high, and processing times are consistently stable.",
@@ -781,7 +781,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/italy.png",
+          "src": "/img/italy.webp",
           "alt": "Italy"
         },
         "country_description": "Italy is one of the top destinations based on recent years' performance. Stable issuance trends.",
@@ -810,7 +810,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/portugal.png",
+          "src": "/img/portugal.webp",
           "alt": "Portugal"
         },
         "country_description": "Portugal is a stable destination with positive trends and attractive processing times.",
@@ -839,7 +839,7 @@
         "picture": {
           "width": 7680,
           "height": 4000,
-          "src": "/img/france.png",
+          "src": "/img/france.webp",
           "alt": "France"
         },
         "country_description": "France is an extraordinary country with numerous well-preserved ancient architectural monuments.",

@@ -11,7 +11,7 @@
     "lint": "next lint"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "@floating-ui/react": "^0.26.28",
@@ -28,7 +28,6 @@
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "recoil": "^0.7.7",
-    "sharp": "^0.35.6",
     "split-type": "^0.3.4",
     "swiper": "^11.1.15",
     "three": "0.179.0",

@@ -83,7 +83,7 @@ function HeroSection({ description }: { description?: string }) {
   });
   const y = useParallax(scrollYProgress, 150);
   const willChange = useWillChange();
-  const heroImage = `/img/preloader/intro-${introIdx + 1}.jpg`;
+  const heroImage = `/img/preloader/intro-${introIdx + 1}.webp`;
 
   useEffect(() => {
     if (!experienceRef.current && canvasRef.current) {
@@ -568,7 +568,7 @@ function CitizenshipSection({
               style={mounted ? { y, willChange } : undefined}
             >
               <Image
-                src="/img/citizenship.jpg"
+                src="/img/citizenship.webp"
                 alt=""
                 aria-hidden="true"
                 className="citizenship-section__image"

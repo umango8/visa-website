@@ -285,7 +285,7 @@ export default function Preloader() {
                     <Image
                       ref={imgRefs.current[idx]}
                       priority
-                      src={`/img/preloader/intro-${slide + 1}.jpg`}
+                      src={`/img/preloader/intro-${slide + 1}.webp`}
                       alt=""
                       aria-hidden="true"
                       className="preloader__image"

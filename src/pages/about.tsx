@@ -165,7 +165,7 @@ function IntroAbout({ text, textRow = [] }: { text?: string; textRow?: string[] 
         <div ref={wrapperRef} className="intro-about__wrapper">
           <div className="intro-about__pic">
             <Image
-              src="/img/about/intro.jpg"
+              src="/img/about/intro.webp"
               alt="GlobalPath Visa Center"
               className="intro-about__image js-about-image"
               sizes="(max-width: 1024px) 150vw, 100vw"

@@ -58,7 +58,7 @@ export default function CountsSection({ title, description, counts = [] }: Count
           <div className="counts-section__pic-inner">
             <div className="counts-section__pic">
               <Image
-                src="/img/mountain-back.png"
+                src="/img/mountain-back.webp"
                 alt=""
                 aria-hidden="true"
                 className="counts-section__image"
@@ -66,7 +66,7 @@ export default function CountsSection({ title, description, counts = [] }: Count
                 sizes="100vw"
               />
               <Image
-                src="/img/mountain-front.png"
+                src="/img/mountain-front.webp"
                 alt=""
                 aria-hidden="true"
                 className="counts-section__image counts-section__image--mountain responsive__item js-magnet-image"

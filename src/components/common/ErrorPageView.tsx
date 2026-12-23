@@ -32,7 +32,7 @@ export default function ErrorPageView({ errorNumber, text }: ErrorPageViewProps)
           </div>
           <Responsive className="error-page-layout__pic">
             <Image
-              src="/img/404.png"
+              src="/img/404.webp"
               alt=""
               className="error-page-layout__image"
               style={{ display: 'block', objectFit: 'cover', objectPosition: 'center' }}
