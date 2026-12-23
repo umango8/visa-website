@@ -1,0 +1,415 @@
+{
+  "meta": {
+    "baseTitle": "GlobalPath Visa Center",
+    "description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "keywords": "",
+    "ogImage": "/img/og-image.webp",
+    "opengraph_description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "twitter_description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "title": "Sitemap"
+  },
+  "cookies": null,
+  "breadcrumbs": [],
+  "phone": "+995 568 921 544",
+  "email": "contact@chipsa.design",
+  "address": "Georgia, Tbilisi, Gomi street 17",
+  "tgLink": "https://t.me/globalpath_visa",
+  "instLink": "https://www.instagram.com/globalpath_visa",
+  "wpLink": "https://wa.me/79363112214",
+  "blogArticles": [
+    {
+      "id": 12,
+      "name": "10 Interesting Facts About Romania",
+      "slug": "10-interesnyx-faktov-o-rumynii",
+      "date": 1717011253,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/romania.png",
+        "alt": "10 Interesting Facts About Romania"
+      },
+      "theme": "Citizenship",
+      "theme_id": 7,
+      "country": "Romania"
+    },
+    {
+      "id": 11,
+      "name": "10 Most Interesting Facts About Italy",
+      "slug": "10-samyx-interesnyx-faktov-ob-italii",
+      "date": 1717010924,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/italy.png",
+        "alt": "10 Most Interesting Facts About Italy"
+      },
+      "theme": "Visas",
+      "theme_id": 5,
+      "country": "Italy"
+    },
+    {
+      "id": 10,
+      "name": "10 Interesting Facts About Mexico",
+      "slug": "10-interesnyx-faktov-o-meksike",
+      "date": 1716924420,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/mexico.png",
+        "alt": "10 Interesting Facts About Mexico"
+      },
+      "theme": "Travel Abroad",
+      "theme_id": 2,
+      "country": "Mexico"
+    }
+  ],
+  "blogNews": [],
+  "serviceTypes": [
+    {
+      "name": "Visa",
+      "slug": "visa",
+      "count_title": "Countries",
+      "count": 8
+    },
+    {
+      "name": "Residency",
+      "slug": "resident",
+      "count_title": "Countries",
+      "count": 3
+    },
+    {
+      "name": "Citizenship",
+      "slug": "citizenship",
+      "count_title": "Countries",
+      "count": 2
+    }
+  ],
+  "additionalServicesResponse": {
+    "total": 7,
+    "items": [
+      {
+        "id": 2,
+        "slug": "pokupka-biletov-na-meropriiatiia1",
+        "name": "Purchase of event tickets",
+        "description": "We assist with purchasing tickets for the most exclusive events.",
+        "picture": {
+          "width": 2024,
+          "height": 2204,
+          "src": "/img/events.png",
+          "alt": "Purchase of event tickets"
+        }
+      },
+      {
+        "id": 3,
+        "slug": "bron-otelei",
+        "name": "Hotel booking",
+        "description": "We will select accommodation based on your request anywhere in the world.",
+        "picture": {
+          "width": 2602,
+          "height": 3252,
+          "src": "/img/hotels.jpg",
+          "alt": "Hotel booking"
+        }
+      },
+      {
+        "id": 4,
+        "slug": "deneznye-perevody",
+        "name": "Money transfers",
+        "description": "Transfer to any part of the world within a few hours.",
+        "picture": {
+          "width": 2028,
+          "height": 2204,
+          "src": "/img/money.png",
+          "alt": "Money transfers"
+        }
+      },
+      {
+        "id": 5,
+        "slug": "bron-stolov-v-restoranax",
+        "name": "Restaurant table booking",
+        "description": "We can book a table in any Moscow restaurant on the same day.",
+        "picture": {
+          "width": 3024,
+          "height": 4032,
+          "src": "/img/restaurans.jpg",
+          "alt": "Restaurant table booking"
+        }
+      },
+      {
+        "id": 6,
+        "slug": "arenda-transporta",
+        "name": "Vehicle rental",
+        "description": "We will help rent a yacht, car, or business jet anywhere in the world.",
+        "picture": {
+          "width": 3500,
+          "height": 2333,
+          "src": "/img/transport.jpg",
+          "alt": "Vehicle rental"
+        }
+      },
+      {
+        "id": 8,
+        "slug": "vip-konserz-servis",
+        "name": "VIP concierge service",
+        "description": "We will help save time and quickly resolve any issues.",
+        "picture": {
+          "width": 4096,
+          "height": 2731,
+          "src": "/img/vip.jpg",
+          "alt": "VIP concierge service"
+        }
+      },
+      {
+        "id": 9,
+        "slug": "biznes-aviaciia",
+        "name": "Business aviation",
+        "description": "We will help rent a private jet with its own crew.",
+        "picture": {
+          "width": 4096,
+          "height": 2309,
+          "src": "/img/avia.jpg",
+          "alt": "Business aviation"
+        }
+      }
+    ]
+  },
+  "allServices": [
+    {
+      "name": "Visa",
+      "slug": "visa",
+      "count_title": "Countries",
+      "count": 8
+    },
+    {
+      "name": "Residency",
+      "slug": "resident",
+      "count_title": "Countries",
+      "count": 3
+    },
+    {
+      "name": "Citizenship",
+      "slug": "citizenship",
+      "count_title": "Countries",
+      "count": 2
+    },
+    {
+      "id": 2,
+      "slug": "pokupka-biletov-na-meropriiatiia1",
+      "name": "Purchase of event tickets",
+      "description": "We assist with purchasing tickets for the most exclusive events.",
+      "picture": {
+        "width": 2024,
+        "height": 2204,
+        "src": "/img/events.png",
+        "alt": "Purchase of event tickets"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "bron-otelei",
+      "name": "Hotel booking",
+      "description": "We will select accommodation based on your request anywhere in the world.",
+      "picture": {
+        "width": 2602,
+        "height": 3252,
+        "src": "/img/hotels.jpg",
+        "alt": "Hotel booking"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "deneznye-perevody",
+      "name": "Money transfers",
+      "description": "Transfer to any part of the world within a few hours.",
+      "picture": {
+        "width": 2028,
+        "height": 2204,
+        "src": "/img/money.png",
+        "alt": "Money transfers"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "bron-stolov-v-restoranax",
+      "name": "Restaurant table booking",
+      "description": "We can book a table in any Moscow restaurant on the same day.",
+      "picture": {
+        "width": 3024,
+        "height": 4032,
+        "src": "/img/restaurans.jpg",
+        "alt": "Restaurant table booking"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "arenda-transporta",
+      "name": "Vehicle rental",
+      "description": "We will help rent a yacht, car, or business jet anywhere in the world.",
+      "picture": {
+        "width": 3500,
+        "height": 2333,
+        "src": "/img/transport.jpg",
+        "alt": "Vehicle rental"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "vip-konserz-servis",
+      "name": "VIP concierge service",
+      "description": "We will help save time and quickly resolve any issues.",
+      "picture": {
+        "width": 4096,
+        "height": 2731,
+        "src": "/img/vip.jpg",
+        "alt": "VIP concierge service"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "biznes-aviaciia",
+      "name": "Business aviation",
+      "description": "We will help rent a private jet with its own crew.",
+      "picture": {
+        "width": 4096,
+        "height": 2309,
+        "src": "/img/avia.jpg",
+        "alt": "Business aviation"
+      }
+    }
+  ],
+  "countries": [
+    {
+      "name": "Romania",
+      "slug": "strana-1",
+      "id": 1
+    },
+    {
+      "name": "Spain",
+      "slug": "strana-2",
+      "id": 2
+    },
+    {
+      "name": "Australia",
+      "slug": "avstraliia",
+      "id": 3
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgiia",
+      "id": 4
+    },
+    {
+      "name": "Kyrgyzstan",
+      "slug": "kirgiziia",
+      "id": 5
+    },
+    {
+      "name": "Tajikistan",
+      "slug": "tadzikistan",
+      "id": 6
+    },
+    {
+      "name": "Kazakhstan",
+      "slug": "kazaxstan",
+      "id": 7
+    },
+    {
+      "name": "France",
+      "slug": "franciia",
+      "id": 8
+    },
+    {
+      "name": "Italy",
+      "slug": "italiia",
+      "id": 9
+    },
+    {
+      "name": "Greece",
+      "slug": "greciia",
+      "id": 10
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugaliia",
+      "id": 11
+    },
+    {
+      "name": "USA",
+      "slug": "usa",
+      "id": 12
+    },
+    {
+      "name": "United Kingdom",
+      "slug": "velikobritaniia",
+      "id": 13
+    },
+    {
+      "name": "China",
+      "slug": "kitai",
+      "id": 14
+    },
+    {
+      "name": "Turkey",
+      "slug": "turciia",
+      "id": 15
+    },
+    {
+      "name": "UAE",
+      "slug": "oae",
+      "id": 16
+    },
+    {
+      "name": "Mexico",
+      "slug": "meksika",
+      "id": 17
+    }
+  ],
+  "weather": {
+    "city": "Washington",
+    "country": "USA",
+    "weather": 29,
+    "service_slug": "usa"
+  },
+  "weather_text": "The perfect time to fly",
+  "article": {
+    "id": 12,
+    "name": "10 Interesting Facts About Romania",
+    "slug": "10-interesnyx-faktov-o-rumynii",
+    "date": 1717011253,
+    "picture": {
+      "width": 7680,
+      "height": 4000,
+      "src": "/img/romania.png",
+      "alt": "10 Interesting Facts About Romania"
+    },
+    "theme": "Citizenship",
+    "theme_id": 7,
+    "country": "Romania"
+  },
+  "reviewsResponse": {
+    "total": 0,
+    "items": [],
+    "filter": [
+      {
+        "title": "Text",
+        "slug": "text",
+        "count": 2
+      },
+      {
+        "title": "Video",
+        "slug": "video",
+        "count": 1
+      },
+      {
+        "title": "Audio",
+        "slug": "audio",
+        "count": 1
+      }
+    ]
+  },
+  "testPopup": {
+    "form": false,
+    "text": "\n                <p>Узнай свои шансы на получение визы в интересующую страну.</p> \n                <p>Ответьте на 6 вопросов, которые помогут узнать на какой срок вам смогут выдать визу. Каждый ответ на вопрос может положительно или отрицательно повлиять на результат.</p>\n            "
+  },
+  "bodyClass": "sitemap-page"
+}

@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "baseTitle": "GlobalPath Visa Center",
+    "description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "keywords": "",
+    "ogImage": "/img/og-image.webp",
+    "opengraph_description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "twitter_description": "In a world where every border is an obstacle to new experiences, we are your guide to carefree travel",
+    "title": "Privacy Policy"
+  },
+  "cookies": null,
+  "breadcrumbs": [
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Privacy Policy"
+    }
+  ],
+  "phone": "+995 568 921 544",
+  "email": "contact@chipsa.design",
+  "address": "Georgia, Tbilisi, Gomi street 17",
+  "tgLink": "https://t.me/globalpath_visa",
+  "instLink": "https://www.instagram.com/globalpath_visa",
+  "wpLink": "https://wa.me/79363112214",
+  "blogArticles": [
+    {
+      "id": 12,
+      "name": "10 Interesting Facts About Romania",
+      "slug": "10-interesnyx-faktov-o-rumynii",
+      "date": 1717011253,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/romania.png",
+        "alt": "10 Interesting Facts About Romania"
+      },
+      "theme": "Citizenship",
+      "theme_id": 7,
+      "country": "Romania"
+    },
+    {
+      "id": 11,
+      "name": "10 Most Interesting Facts About Italy",
+      "slug": "10-samyx-interesnyx-faktov-ob-italii",
+      "date": 1717010924,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/italy.png",
+        "alt": "10 Most Interesting Facts About Italy"
+      },
+      "theme": "Visas",
+      "theme_id": 5,
+      "country": "Italy"
+    },
+    {
+      "id": 10,
+      "name": "10 Interesting Facts About Mexico",
+      "slug": "10-interesnyx-faktov-o-meksike",
+      "date": 1716924420,
+      "picture": {
+        "width": 7680,
+        "height": 4000,
+        "src": "/img/mexico.png",
+        "alt": "10 Interesting Facts About Mexico"
+      },
+      "theme": "Travel Abroad",
+      "theme_id": 2,
+      "country": "Mexico"
+    }
+  ],
+  "blogNews": [],
+  "serviceTypes": [
+    {
+      "name": "Visa",
+      "slug": "visa",
+      "count_title": "Countries",
+      "count": 8
+    },
+    {
+      "name": "Residency",
+      "slug": "resident",
+      "count_title": "Countries",
+      "count": 3
+    },
+    {
+      "name": "Citizenship",
+      "slug": "citizenship",
+      "count_title": "Countries",
+      "count": 2
+    }
+  ],
+  "additionalServicesResponse": {
+    "total": 7,
+    "items": [
+      {
+        "id": 2,
+        "slug": "pokupka-biletov-na-meropriiatiia1",
+        "name": "Purchase of event tickets",
+        "description": "We assist with purchasing tickets for the most exclusive events.",
+        "picture": {
+          "width": 2024,
+          "height": 2204,
+          "src": "/img/events.png",
+          "alt": "Purchase of event tickets"
+        }
+      },
+      {
+        "id": 3,
+        "slug": "bron-otelei",
+        "name": "Hotel booking",
+        "description": "We will select accommodation based on your request anywhere in the world.",
+        "picture": {
+          "width": 2602,
+          "height": 3252,
+          "src": "/img/hotels.jpg",
+          "alt": "Hotel booking"
+        }
+      },
+      {
+        "id": 4,
+        "slug": "deneznye-perevody",
+        "name": "Money transfers",
+        "description": "Transfer to any part of the world within a few hours.",
+        "picture": {
+          "width": 2028,
+          "height": 2204,
+          "src": "/img/money.png",
+          "alt": "Money transfers"
+        }
+      },
+      {
+        "id": 5,
+        "slug": "bron-stolov-v-restoranax",
+        "name": "Restaurant table booking",
+        "description": "We can book a table in any Moscow restaurant on the same day.",
+        "picture": {
+          "width": 3024,
+          "height": 4032,
+          "src": "/img/restaurans.jpg",
+          "alt": "Restaurant table booking"
+        }
+      },
+      {
+        "id": 6,
+        "slug": "arenda-transporta",
+        "name": "Vehicle rental",
+        "description": "We will help rent a yacht, car, or business jet anywhere in the world.",
+        "picture": {
+          "width": 3500,
+          "height": 2333,
+          "src": "/img/transport.jpg",
+          "alt": "Vehicle rental"
+        }
+      },
+      {
+        "id": 8,
+        "slug": "vip-konserz-servis",
+        "name": "VIP concierge service",
+        "description": "We will help save time and quickly resolve any issues.",
+        "picture": {
+          "width": 4096,
+          "height": 2731,
+          "src": "/img/vip.jpg",
+          "alt": "VIP concierge service"
+        }
+      },
+      {
+        "id": 9,
+        "slug": "biznes-aviaciia",
+        "name": "Business aviation",
+        "description": "We will help rent a private jet with its own crew.",
+        "picture": {
+          "width": 4096,
+          "height": 2309,
+          "src": "/img/avia.jpg",
+          "alt": "Business aviation"
+        }
+      }
+    ]
+  },
+  "allServices": [
+    {
+      "name": "Visa",
+      "slug": "visa",
+      "count_title": "Countries",
+      "count": 8
+    },
+    {
+      "name": "Residency",
+      "slug": "resident",
+      "count_title": "Countries",
+      "count": 3
+    },
+    {
+      "name": "Citizenship",
+      "slug": "citizenship",
+      "count_title": "Countries",
+      "count": 2
+    },
+    {
+      "id": 2,
+      "slug": "pokupka-biletov-na-meropriiatiia1",
+      "name": "Purchase of event tickets",
+      "description": "We assist with purchasing tickets for the most exclusive events.",
+      "picture": {
+        "width": 2024,
+        "height": 2204,
+        "src": "/img/events.png",
+        "alt": "Purchase of event tickets"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "bron-otelei",
+      "name": "Hotel booking",
+      "description": "We will select accommodation based on your request anywhere in the world.",
+      "picture": {
+        "width": 2602,
+        "height": 3252,
+        "src": "/img/hotels.jpg",
+        "alt": "Hotel booking"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "deneznye-perevody",
+      "name": "Money transfers",
+      "description": "Transfer to any part of the world within a few hours.",
+      "picture": {
+        "width": 2028,
+        "height": 2204,
+        "src": "/img/money.png",
+        "alt": "Money transfers"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "bron-stolov-v-restoranax",
+      "name": "Restaurant table booking",
+      "description": "We can book a table in any Moscow restaurant on the same day.",
+      "picture": {
+        "width": 3024,
+        "height": 4032,
+        "src": "/img/restaurans.jpg",
+        "alt": "Restaurant table booking"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "arenda-transporta",
+      "name": "Vehicle rental",
+      "description": "We will help rent a yacht, car, or business jet anywhere in the world.",
+      "picture": {
+        "width": 3500,
+        "height": 2333,
+        "src": "/img/transport.jpg",
+        "alt": "Vehicle rental"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "vip-konserz-servis",
+      "name": "VIP concierge service",
+      "description": "We will help save time and quickly resolve any issues.",
+      "picture": {
+        "width": 4096,
+        "height": 2731,
+        "src": "/img/vip.jpg",
+        "alt": "VIP concierge service"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "biznes-aviaciia",
+      "name": "Business aviation",
+      "description": "We will help rent a private jet with its own crew.",
+      "picture": {
+        "width": 4096,
+        "height": 2309,
+        "src": "/img/avia.jpg",
+        "alt": "Business aviation"
+      }
+    }
+  ],
+  "countries": [
+    {
+      "name": "Romania",
+      "slug": "strana-1",
+      "id": 1
+    },
+    {
+      "name": "Spain",
+      "slug": "strana-2",
+      "id": 2
+    },
+    {
+      "name": "Australia",
+      "slug": "avstraliia",
+      "id": 3
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgiia",
+      "id": 4
+    },
+    {
+      "name": "Kyrgyzstan",
+      "slug": "kirgiziia",
+      "id": 5
+    },
+    {
+      "name": "Tajikistan",
+      "slug": "tadzikistan",
+      "id": 6
+    },
+    {
+      "name": "Kazakhstan",
+      "slug": "kazaxstan",
+      "id": 7
+    },
+    {
+      "name": "France",
+      "slug": "franciia",
+      "id": 8
+    },
+    {
+      "name": "Italy",
+      "slug": "italiia",
+      "id": 9
+    },
+    {
+      "name": "Greece",
+      "slug": "greciia",
+      "id": 10
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugaliia",
+      "id": 11
+    },
+    {
+      "name": "USA",
+      "slug": "usa",
+      "id": 12
+    },
+    {
+      "name": "United Kingdom",
+      "slug": "velikobritaniia",
+      "id": 13
+    },
+    {
+      "name": "China",
+      "slug": "kitai",
+      "id": 14
+    },
+    {
+      "name": "Turkey",
+      "slug": "turciia",
+      "id": 15
+    },
+    {
+      "name": "UAE",
+      "slug": "oae",
+      "id": 16
+    },
+    {
+      "name": "Mexico",
+      "slug": "meksika",
+      "id": 17
+    }
+  ],
+  "weather": {
+    "city": "Washington",
+    "country": "USA",
+    "weather": 29,
+    "service_slug": "usa"
+  },
+  "weather_text": "The perfect time to fly",
+  "article": {
+    "id": 12,
+    "name": "10 Interesting Facts About Romania",
+    "slug": "10-interesnyx-faktov-o-rumynii",
+    "date": 1717011253,
+    "picture": {
+      "width": 7680,
+      "height": 4000,
+      "src": "/img/romania.png",
+      "alt": "10 Interesting Facts About Romania"
+    },
+    "theme": "Citizenship",
+    "theme_id": 7,
+    "country": "Romania"
+  },
+  "reviewsResponse": {
+    "total": 0,
+    "items": [],
+    "filter": [
+      {
+        "title": "Text",
+        "slug": "text",
+        "count": 2
+      },
+      {
+        "title": "Video",
+        "slug": "video",
+        "count": 1
+      },
+      {
+        "title": "Audio",
+        "slug": "audio",
+        "count": 1
+      }
+    ]
+  },
+  "testPopup": {
+    "form": false,
+    "text": "\n                <p>Узнай свои шансы на получение визы в интересующую страну.</p> \n                <p>Ответьте на 6 вопросов, которые помогут узнать на какой срок вам смогут выдать визу. Каждый ответ на вопрос может положительно или отрицательно повлиять на результат.</p>\n            "
+  },
+  "bodyClass": "privacy-page",
+  "policyWysiwyg": "<p style=\"margin-left:0.0px;\">This privacy policy outlines the principles for processing personal information that we collect from users (website visitors) or that users provide to us in connection with the use of the website globalpathvisa.com.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">This website is owned by Individual Entrepreneur Alina Sergeevna Silaeva (Taxpayer ID: 771895759133), legal address: Georgia, Tbilisi, Gomi street 17.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">By using the website globalpathvisa.com, the user:</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">1. Agrees to the terms of this Policy. Individual Entrepreneur Alina Sergeevna Silaeva publishes any changes to the Privacy Policy on this website and recommends that users, clients, and partners regularly visit this page to check for updates. If a user does not agree with the terms of this Policy, they should immediately cease any use of the website.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">2. Confirms that the information they provide (full name, email address, phone number) is accurate.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">3. Confirms that all data is provided voluntarily.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">4. Expresses full and unconditional consent to the use of their personal data for maintaining communication in any manner, including phone calls to the provided landline and/or mobile phone, sending SMS messages to the provided mobile phone, sending emails to the provided email address for the purpose of informing about new products/services, notifying about ongoing promotions, events, discounts, their results, conducting remote surveys to study opinions about products/services, retail organizations, sending newsletters, and similar purposes.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">Consent is granted to Individual Entrepreneur Alina Sergeevna Silaeva (Taxpayer ID: 771895759133) indefinitely.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>1. General Provisions</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">1.1. This Privacy Policy (hereinafter referred to as the Policy) establishes the procedure for processing and protecting the personal data of users (hereinafter referred to as Users) that may be obtained by the GlobalPath Visa Center (hereinafter referred to as the Center) when using the website globalpathvisa.com (hereinafter referred to as the Website).</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">1.2. By using the Website, the User consents to the processing of their personal data in accordance with this Policy.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">1.3. This website is owned by Individual Entrepreneur Alina Sergeevna Silaeva (Taxpayer ID: 771895759133), legal address: Georgia, Tbilisi, Gomi street 17.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>2. Processing of Personal Data</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">2.1. The Center collects and processes the following categories of Users’ personal data:</p><p style=\"margin-left:0.0px;\">• Full name;</p><p style=\"margin-left:0.0px;\">• Contact information (phone number, email address);</p><p style=\"margin-left:0.0px;\">• Passport details;</p><p style=\"margin-left:0.0px;\">• Information about visa applications;</p><p style=\"margin-left:0.0px;\">• Other data necessary for providing services.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">2.2. Personal data is processed for the following purposes:</p><p style=\"margin-left:0.0px;\">• Provision of visa and related services;</p><p style=\"margin-left:0.0px;\">• Communication with Users;</p><p style=\"margin-left:0.0px;\">• Improving the quality of services;</p><p style=\"margin-left:0.0px;\">• Compliance with legal requirements.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>3. Protection of Personal Data</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">3.1. The Center takes necessary organizational and technical measures to protect Users’ personal data from unauthorized or accidental access, destruction, alteration, blocking, copying, distribution, or other unlawful actions by third parties.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">3.2. Only authorized Center employees who are obligated to maintain confidentiality and prevent unauthorized use of personal data have access to personal data.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>4. Transfer of Personal Data to Third Parties</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">4.1. The Center does not transfer Users’ personal data to third parties without their prior consent, except in cases provided for by the legislation of the country.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">4.2. Personal data may be transferred to authorized state authorities of the Russian Federation only on the grounds and in the manner established by the legislation of the Russian Federation.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>5. Users’ Rights</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">5.1. Users have the right to obtain information regarding the processing of their personal data. Users may request that the Center clarify, block, or destroy their personal data if it is incomplete, outdated, inaccurate, unlawfully obtained, or not necessary for the stated purpose of processing.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">5.2. To exercise their rights, Users may contact the Center by sending a corresponding request to the email address contact@globalpathvisa.com</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>6. Changes to the Privacy Policy</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">6.1. The Center reserves the right to make changes to this Policy. The new version of the Policy takes effect upon its posting on the Website, unless otherwise specified in the new version of the Policy.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">6.2. Users are recommended to regularly review the Policy for changes. Continued use of the Website after changes have been made constitutes the User’s acceptance of the new version of the Policy.</p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\"><strong>7. Contact Information</strong></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">7.1. For any questions related to this Privacy Policy, Users may contact the GlobalPath Visa Center at the email address <a href=\"mailto:contact@globalpathvisa.com\">contact@globalpathvisa.com</a></p><p style=\"margin-left:0.0px;\"> </p><p style=\"margin-left:0.0px;\">This Privacy Policy has been developed and operates in accordance with the legislation of the country.</p>"
+}
